@@ -197,6 +197,7 @@ table.keys th { color: var(--text); font-family: var(--px); font-size: 9px; font
 .release { padding: 26px 30px; margin-bottom: 30px; }
 .release h3 { display: flex; align-items: center; gap: 14px; font-size: 16px; }
 .release h3 .new { font-size: 8px; background: var(--b); color: #03201c; padding: 6px 8px; box-shadow: 3px 3px 0 var(--ink); }
+.release h3 .tag { font-size: 8px; background: var(--line, #333); color: var(--mute); padding: 6px 8px; }
 .release ul { margin: 14px 0 0; color: var(--dim); padding-left: 0; list-style: none; }
 .release li { padding-left: 24px; position: relative; }
 .release li::before { content: ""; position: absolute; left: 0; top: 10px; width: 10px; height: 10px; background: var(--a); }
