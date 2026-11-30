@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ – Zetris</title>
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="assets/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="faq">
+
+<div class="wrap page-head">
+  <div class="kicker">FAQ</div>
+  <h2>Questions &amp; answers</h2>
+</div>
+
+<section style="padding-top:10px" class="reveal">
+  <div class="wrap">
+    <details open><summary>Does Zetris include the game?</summary>
+      <p>No. Zetris contains no graphics, music, level data or ROM. It reads everything at runtime from a ROM image of a cartridge you own. Without your own ROM it won't start.</p></details>
+    <details><summary>Where can I get the ROM?</summary>
+      <p>Dump it from your own cartridge with a dumping device. We don't share ROMs or links to them, and won't answer requests for them.</p></details>
+    <details><summary>Is it a remake or an emulator?</summary>
+      <p>Neither. The original game routines were translated into C and run natively, with a model of the console's picture and sound chips. A test tool runs every translated routine next to the original code in a CPU emulator with random states – all of them match.</p></details>
+    <details><summary>Does it play exactly like the original?</summary>
+      <p>Yes, with default settings. All helpers (ghost piece, hard drop, faster DAS, shift-to-wall) are off by default, marked with an ASSIST tag when on, and kept out of the classic highscore table. Visual effects never change the game itself.</p></details>
+    <details><summary>Windows says the file could be dangerous</summary>
+      <p>The program is not code-signed, so SmartScreen shows a warning. Click <i>More info → Run anyway</i>. If you're unsure, scan the file yourself first.</p></details>
+    <details><summary>Online doesn't connect</summary>
+      <ul><li>Both players need the same Zetris version.</li>
+        <li>If the lobby shows "same Wi-Fi or VPN only", the router didn't open the port. Open UDP 7777 by hand or use ZeroTier / Radmin VPN.</li>
+        <li>Allow Zetris in the Windows firewall.</li>
+        <li>Some mobile hotspots and providers (CGNAT) block incoming connections – a VPN helps there.</li></ul></details>
+    <details><summary>Online feels laggy</summary>
+      <p>Raise <i>Input delay</i> in the lobby from 3 to 4 or 5 frames. With a good connection 2 also works. The ping is shown at the top right in game.</p></details>
+    <details><summary>What does DESYNC mean?</summary>
+      <p>Both PCs compare a checksum of the game every second. If they ever differ, the games drifted apart. That should never happen – if it does, please open an issue on GitHub with the mode and level.</p></details>
+    <details><summary>Where are my settings and saves?</summary>
+      <p>In <code>%APPDATA%\Zetris\Zetris\</code>: <code>settings.ini</code>, highscores, records and saves for Infinite and Zen, plus your imported ROM.</p></details>
+    <details><summary>Will there be Linux / macOS builds?</summary>
+      <p>Zetris is built on SDL3 and also runs on Linux. Official builds for other systems may come later.</p></details>
+  </div>
+</section>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

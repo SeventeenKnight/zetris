@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zetris – the 1989 NES block puzzle, rebuilt for PC</title>
+<meta name="description" content="Zetris is an unofficial native PC port of a 1989 NES block puzzle classic, rebuilt by reverse engineering. Bring your own ROM. New modes, online play, spells, bosses and pixel-art themes.">
+<meta property="og:title" content="Zetris">
+<meta property="og:description" content="The classic NES block puzzle, rebuilt for PC. New modes, online play, pixel-perfect.">
+<meta property="og:image" content="img/hero_poster.png">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="assets/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="logo-blocks" aria-label="ZETRIS"></div>
+      <h1>The classic,<br><em>rebuilt</em> for PC.</h1>
+      <p class="sub">A native port of the 1989 NES block puzzle, made by reverse engineering the original. Same feel – plus new modes, online play and a lot of polish.</p>
+      <div class="cta">
+        <a class="btn big shine" data-gh="/releases/latest"><svg class="ico" viewBox="0 0 10 10"><rect x="4" y="0" width="2" height="5"/><rect x="2" y="3" width="6" height="1"/><rect x="3" y="4" width="4" height="1"/><rect x="4" y="5" width="2" height="1"/><rect x="1" y="8" width="8" height="2"/></svg><span>DOWNLOAD<span class="sub">WINDOWS · V1.2 · FREE</span></span></a>
+        <a class="btn ghost big" href="setup.html"><svg class="ico" viewBox="0 0 10 10"><rect x="1" y="1" width="3" height="8"/><rect x="6" y="1" width="3" height="8"/><rect x="4" y="2" width="2" height="7"/></svg><span>SETUP<span class="sub">IN 4 STEPS</span></span></a>
+      </div>
+      <p class="meta"><b>★</b> BRING YOUR OWN ROM &nbsp; <b>★</b> NO ACCOUNT &nbsp; <b>★</b> NO ADS</p>
+    </div>
+    <div class="screen">
+      <video class="pixel" src="img/hero.mp4" poster="img/hero_poster.png" autoplay muted loop playsinline></video><span class="led"></span>
+    </div>
+  </div>
+</header>
+<div class="wrap divider"></div>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <div class="kicker">THE ORIGINAL, UNTOUCHED</div>
+        <h2>Feels exactly like the cartridge</h2>
+        <p class="lead">Zetris is not a remake. The original game logic was translated from 6502 assembly into C and tested against the original code, instruction by instruction, until all routines matched.</p>
+        <ul>
+          <li>Original gravity, DAS, randomizer and scoring</li>
+          <li>Original music and sound, synthesized like the real console</li>
+          <li>Every change sits behind a toggle – the 1989 experience is the default</li>
+        </ul>
+      </div>
+      <div class="media"><div class="screen"><img class="pixel" src="img/quad.png" alt="Line clear with effects"></div></div>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <div class="kicker">ENHANCEMENTS</div>
+        <h2>Make it look the way you like</h2>
+        <p class="lead">Smooth rotation and slides, particles, a shockwave on four-line clears, a stack that shatters on game over. Pure visuals – the game underneath stays the same.</p>
+        <ul>
+          <li>6 color schemes and 6 block styles</li>
+          <li>8 background patterns, 10 colors, 4 frame styles</li>
+          <li>Scanlines and CRT filter, pixel-perfect scaling</li>
+        </ul>
+      </div>
+      <div class="media"><div class="screen"><img class="pixel" src="img/glow.png" alt="Glow theme"></div></div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="kicker">ONLINE</div>
+        <h2>Play with a friend – with one code</h2>
+        <p class="lead">Host a game, send the lobby code, done. Zetris opens the port on your router by itself and only sends button presses, so it stays fast and fair.</p>
+        <ul>
+          <li>Versus, Co-op and Magic online</li>
+          <li>Lockstep netcode with input delay and desync check</li>
+          <li>No account, no server, no ads</li>
+        </ul>
+      </div>
+      <div class="media"><div class="screen"><img class="pixel" src="img/lobby.png" alt="Online lobby code"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt reveal">
+  <div class="wrap">
+    <div class="kicker">MODES</div>
+    <h2>Ten ways to play</h2>
+    <p class="lead">The classic modes are all there. The new ones run on the same untouched core.</p>
+    <div class="modes">
+      <div class="mode" style="--accent:#b495ff"><span class="tag">classic</span><b>A-TYPE</b><span>The marathon you know.</span></div>
+      <div class="mode" style="--accent:#b495ff"><span class="tag">classic</span><b>B-TYPE</b><span>25 lines with junk at the bottom.</span></div>
+      <div class="mode" style="--accent:#2fd6c1"><span class="tag">solo</span><b>INFINITE</b><span>No score cap, no crash at high levels. Save and continue later.</span></div>
+      <div class="mode" style="--accent:#2fd6c1"><span class="tag">solo</span><b>ZEN</b><span>No game over, steady speed. Just play.</span></div>
+      <div class="mode" style="--accent:#ffcf5c"><span class="tag">solo</span><b>DIG</b><span>Dig through junk to the treasure, against the clock.</span></div>
+      <div class="mode" style="--accent:#ff9a3d"><span class="tag">solo</span><b>HOT BOMB</b><span>Bombs land on your stack. Clear their row before the fuse burns down.</span></div>
+      <div class="mode" style="--accent:#ff5f86"><span class="tag">solo</span><b>BOSS</b><span>Your lines hurt pixel monsters. They throw junk back.</span></div>
+      <div class="mode" style="--accent:#ff5f86"><span class="tag">2 players</span><b>VERSUS</b><span>Garbage battles – the original's hidden two-player code, unlocked.</span></div>
+      <div class="mode" style="--accent:#5fe08a"><span class="tag">2 players</span><b>CO-OP</b><span>Topped out? Your partner clears lines to bring you back.</span></div>
+      <div class="mode" style="--accent:#c77dff"><span class="tag">2 players</span><b>MAGIC</b><span>Versus with spells: Junk, Speed, Flip, Blind, Clear, Slow, Shield.</span></div>
+    </div>
+    <div class="gallery">
+      <figure><img src="img/magic.png" alt="Magic mode"><figcaption>Magic – a FLIP spell hits player 2</figcaption></figure>
+      <figure><img src="img/boss.png" alt="Boss mode"><figcaption>Boss – the slime is about to attack</figcaption></figure>
+      <figure><img src="img/bomb.png" alt="Hot bomb mode"><figcaption>Hot Bomb – 12 pieces left</figcaption></figure>
+      <figure><img src="img/versus.png" alt="Online versus"><figcaption>Online versus</figcaption></figure>
+      <figure><img src="img/preview.png" alt="Mode preview"><figcaption>Every mode has a live preview</figcaption></figure>
+      <figure><img src="img/stars.png" alt="Stars theme"><figcaption>Stars pattern with glow frames</figcaption></figure>
+      <figure><img src="img/death.png" alt="Game over"><figcaption>Game over, the dramatic way</figcaption></figure>
+      <figure><img src="img/menu.png" alt="Main menu"><figcaption>Animated main menu</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="kicker">QUALITY OF LIFE</div>
+    <h2>Small things that matter</h2>
+    <div class="cards">
+      <div class="card"><div class="ic">A</div><h3>Controller ready</h3><p>Xbox, PlayStation and Switch button icons, detected automatically. Two controllers for local versus.</p></div>
+      <div class="card"><div class="ic">#</div><h3>Rebind everything</h3><p>All keys for both players. Shoulder buttons move one column, if you want.</p></div>
+      <div class="card"><div class="ic">+</div><h3>Optional helpers</h3><p>Ghost piece, hard drop, faster DAS – marked as ASSIST and kept out of classic highscores.</p></div>
+      <div class="card"><div class="ic">*</div><h3>Settings anywhere</h3><p>ESC opens a sliding settings panel with nine pages – in the menu and mid-game.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2 style="margin-bottom:12px">Ready in a minute</h2>
+        <p>Download, unzip, start, pick your own ROM file. That's it – Zetris checks it and keeps it only on your PC.</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end">
+        <a class="btn shine" data-gh="/releases/latest"><svg class="ico" viewBox="0 0 10 10"><rect x="4" y="0" width="2" height="5"/><rect x="2" y="3" width="6" height="1"/><rect x="3" y="4" width="4" height="1"/><rect x="4" y="5" width="2" height="1"/><rect x="1" y="8" width="8" height="2"/></svg>DOWNLOAD</a>
+        <a class="btn teal" href="setup.html"><svg class="ico" viewBox="0 0 10 10"><rect x="1" y="1" width="3" height="8"/><rect x="6" y="1" width="3" height="8"/><rect x="4" y="2" width="2" height="7"/></svg>SETUP</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
