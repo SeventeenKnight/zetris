@@ -44,7 +44,7 @@
 
 <img src="img/h_start.svg" width="100%" alt="Get started">
 
-1. Download **`Zetris-1.2.1.zip`** from [Releases](https://github.com/SeventeenKnight/zetris/releases/latest) and unzip it.
+1. Download **`Zetris-1.2.2.zip`** from [Releases](https://github.com/SeventeenKnight/zetris/releases/latest) and unzip it.
 2. Start **`Zetris.exe`**. Windows may show a SmartScreen warning: *More info → Run anyway*.
 3. On the first start, pick the ROM of **your own cartridge** (North American release). Zetris checks it and keeps it only on your PC.
 4. Press **Esc** for settings – or hold **Select / View / Share / –** on a controller.
