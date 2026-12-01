@@ -19,7 +19,9 @@
   foot.innerHTML = `<div class="wrap"><div>
       <p><b style="color:var(--dim)">Zetris</b> is an unofficial fan project for preservation and fun. It is not affiliated with, endorsed or sponsored by any rights holder of the original game.</p>
       <p>Zetris ships no game data. All graphics, music and game data are read at runtime from a ROM image that you dumped from a cartridge you own. Do not ask for ROMs – we cannot help with that.</p>
-      <p>All trademarks belong to their respective owners.</p></div>
+      <p>All trademarks belong to their respective owners.</p>
+      <p class="legal"><b style="color:var(--dim)">License:</b> Zetris is freeware – free to download, play and share unchanged. The game's source code is not published.
+        <b style="color:var(--dim)">Feedback &amp; bugs:</b> <a href="${gh}/issues" target="_blank" rel="noopener">open an issue on GitHub</a>.</p></div>
     <nav>${links.map(l => `<a href="${l[0]}">${l[1]}</a>`).join("")}<a href="${gh}" target="_blank" rel="noopener">GitHub</a></nav></div>`;
   document.body.append(foot);
 
@@ -81,10 +83,10 @@
 })();
 
 
-/* Version auf den Download-Knöpfen automatisch vom neuesten GitHub-Release holen */
+/* Version auf den Download-Knöpfen und den direkten Download-Link vom neuesten GitHub-Release holen */
 (function () {
   if (!window.fetch) return;
-  fetch('https://api.github.com/repos/SeventeenKnight/zetris/releases/latest?vers=1')
+  fetch('https://api.github.com/repos/SeventeenKnight/zetris/releases/latest')
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (rel) {
       if (!rel || !rel.tag_name) return;
@@ -92,6 +94,18 @@
       document.querySelectorAll('.btn .sub').forEach(function (s) {
         s.textContent = s.textContent.replace(/V[0-9]+(?:[.][0-9]+)+/i, 'V' + v);
       });
+      var zip = (rel.assets || []).filter(function (a) { return /\.zip$/i.test(a.name); })[0];
+      if (!zip) return;
+      document.querySelectorAll('[data-asset]').forEach(function (a) { a.href = zip.browser_download_url; });
+      document.querySelectorAll('[data-asset-name]').forEach(function (n) { n.textContent = zip.name; });
     })
     .catch(function () {});
 })();
+
+/* Kopieren-Knöpfe */
+document.querySelectorAll('.copy[data-copy]').forEach(function (b) {
+  b.onclick = function () {
+    var t = b.dataset.copy, done = function () { var o = b.textContent; b.textContent = 'COPIED'; setTimeout(function () { b.textContent = o; }, 1400); };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function () {});
+  };
+});
