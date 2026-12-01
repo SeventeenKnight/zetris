@@ -29,7 +29,7 @@
       <p>The program is not code-signed, so SmartScreen shows a warning. Click <i>More info → Run anyway</i>. If you're unsure, scan the file yourself first.</p></details>
     <details><summary>Online doesn't connect</summary>
       <ul><li>Both players need the same Zetris version.</li>
-        <li>If the lobby shows "same Wi-Fi or VPN only", the router didn't open the port. Open UDP 7777 by hand or use ZeroTier / Radmin VPN.</li>
+        <li>Since 1.2.4 the host gets a short code (like AB1-2CD) that works across different networks. Both games find each other through a public meeting point (STUN + ntfy.sh, only your addresses are shared there), then play directly. Some networks (certain mobile hotspots or company networks) block this – then open UDP 7777 on the host's router or use ZeroTier / Radmin VPN.</li>
         <li>Allow Zetris in the Windows firewall.</li>
         <li>Some mobile hotspots and providers (CGNAT) block incoming connections – a VPN helps there.</li></ul></details>
     <details><summary>Online feels laggy</summary>
