@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>A native PC port of the 1989 NES block puzzle, rebuilt by reverse engineering the original.</b><br>
-  Same feel as the cartridge – plus new modes, online play and a lot of pixel polish.
+  Same feel as the cartridge – plus new modes, online play, leaderboards and a lot of pixel polish.
 </p>
 
 <p align="center"><img src="img/divider.svg" width="100%" alt=""></p>
@@ -19,8 +19,9 @@
 | | |
 |:--|:--|
 | 🎮 **Feels like the cartridge** | The original game logic, translated from 6502 assembly to C and checked routine by routine against the original code. Original gravity, DAS, randomizer, scoring and music. |
-| 🌐 **Online with one code** | Host a game, send the lobby code, play. The router port opens by itself (UPnP). Lockstep netcode with a desync check – no account, no server. |
-| ✨ **Your look** | 6 color schemes, 6 block styles, 8 background patterns, 4 frame styles, scanlines and CRT filter. Smooth rotation, slides, particles and shockwaves. |
+| 🌐 **Online with one code** | Host a game, send the short code (like `K7Q-F2M`), play – across different networks. Friends can watch live with the same code. No account. |
+| 🏆 **Daily & leaderboards** | A daily challenge with the same pieces for everyone, online leaderboards for every solo mode, ghost races against your best run, and custom rules you can share as a 5-letter code. |
+| ✨ **Your look** | 7 color schemes, 6 block styles, 9 background patterns, 4 frame styles, scanlines and CRT filter. Smooth rotation, slides, particles and shockwaves. |
 | 🕹 **Controller ready** | Xbox, PlayStation and Switch button icons, detected automatically. Every key rebindable for two players. |
 | 🧩 **Fair by default** | Ghost piece, hard drop and faster DAS are optional, marked as ASSIST and kept out of classic highscores. |
 
@@ -35,7 +36,7 @@
   <img src="img/magic.png" width="24%" alt="Magic mode">
   <img src="img/boss.png" width="24%" alt="Boss mode">
   <img src="img/bomb.png" width="24%" alt="Hot Bomb mode">
-  <img src="img/lobby.png" width="24%" alt="Online lobby">
+  <img src="img/daily.png" width="24%" alt="Daily challenge">
 </p>
 
 <img src="img/h_modes.svg" width="100%" alt="Modes">
@@ -44,7 +45,7 @@
 
 <img src="img/h_start.svg" width="100%" alt="Get started">
 
-1. Download **`Zetris-1.2.4.zip`** from [Releases](https://github.com/SeventeenKnight/zetris/releases/latest) and unzip it.
+1. Download **`Zetris-1.2.5.zip`** from [Releases](https://github.com/SeventeenKnight/zetris/releases/latest) and unzip it.
 2. Start **`Zetris.exe`**. Windows may show a SmartScreen warning: *More info → Run anyway*.
 3. On the first start, pick the ROM of **your own cartridge** (North American release). Zetris checks it and keeps it only on your PC.
 4. Press **Esc** for settings – or hold **Select / View / Share / –** on a controller.

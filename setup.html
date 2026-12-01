@@ -19,22 +19,23 @@
 <section style="padding-top:10px" class="reveal">
   <div class="wrap">
     <ol class="steps">
-      <li><b>Download</b>Get the latest <code>Zetris-x.y.zip</code> from the <a data-gh="/releases/latest">Releases page</a> and unzip it into any folder.</li>
+      <li><b>Download</b>Get <a data-asset data-gh="/releases/latest"><code data-asset-name>Zetris-1.2.5.zip</code></a> (the newest version, straight from GitHub) and unzip it into any folder. Older versions are on the <a data-gh="/releases">Releases page</a>.</li>
       <li><b>Start Zetris</b>Double-click <code>Zetris.exe</code>. Windows may show a SmartScreen warning because the program is not signed – click <i>More info → Run anyway</i>.</li>
       <li><b>Pick your ROM</b>On the first start, press <kbd>Enter</kbd> and choose your ROM file, or drag it onto the window. Zetris checks the checksum and keeps a copy only in your user folder.</li>
       <li><b>Play</b>Press <kbd>Esc</kbd> for settings. Want to pick a different ROM later? <i>Esc → System → Import ROM again</i>.</li>
     </ol>
 
-    <div class="note info"><b>Which ROM?</b> The North American release of the 1989 NES game by Nintendo (the version with the "USA" region). Expected checksum of the ROM data:<br>
-      <code>SHA-1 (PRG + CHR) fd9079cb5e8479eb06d93c2ae5175bfce871746a</code><br>
-      Headered and NES 2.0 dumps both work. Other versions or modified ROMs are rejected.</div>
+    <div class="note info"><b>Which ROM?</b> The North American release of the 1989 NES game by Nintendo (the version with the "USA" region).
+      Zetris checks the SHA-1 of the game data <b>without</b> the 16-byte iNES header (PRG + CHR):
+      <div class="hash"><code>fd9079cb5e8479eb06d93c2ae5175bfce871746a</code><button class="copy" data-copy="fd9079cb5e8479eb06d93c2ae5175bfce871746a">COPY</button></div>
+      A checksum tool that hashes the whole <code>.nes</code> file will show a different value – that's normal. Headered and NES 2.0 dumps both work. Other versions or modified ROMs are rejected.</div>
     <div class="note">We can't provide ROMs or links to them. Please dump your own cartridge.</div>
 
     <h2 style="margin-top:60px">Controls</h2>
     <table class="keys">
       <tr><th>Action</th><th>Keyboard (player 1)</th><th>Keyboard (player 2)</th><th>Controller</th></tr>
       <tr><td>Move</td><td>Arrow keys</td><td>W A S D</td><td>D-pad / left stick</td></tr>
-      <tr><td>Rotate right / left</td><td>X / Z</td><td>G / F</td><td>South / East button</td></tr>
+      <tr><td>Rotate right / left</td><td>X / Z <small>(German keyboard: X / Y)</small></td><td>G / F</td><td>South / East button</td></tr>
       <tr><td>Start / pause</td><td>Enter</td><td>Tab</td><td>Start / Menu / Options / +</td></tr>
       <tr><td>Select (spells in Magic)</td><td>Right Shift</td><td>Left Shift</td><td>Back / View / Share / –</td></tr>
       <tr><td>Shift one column</td><td>Q / E</td><td>–</td><td>Shoulder buttons</td></tr>
@@ -42,14 +43,16 @@
       <tr><td>Fullscreen</td><td>F11 or Alt+Enter</td><td>–</td><td>–</td></tr>
     </table>
     <p class="lead" style="font-size:16px">Every key can be changed under <i>Esc → Buttons / D-Pad / Player 2</i>.</p>
+    <div class="note info"><b>German (QWERTZ) and other keyboards:</b> keys work by their <i>position</i>, like on a US keyboard. On a German keyboard, "rotate left" is the key labeled <kbd>Y</kbd> (bottom left, where US keyboards have Z). The button hints in the game show the label of your own keyboard.</div>
 
     <h2 style="margin-top:60px">Playing online</h2>
     <ol class="steps">
-      <li><b>Host</b>Main menu → <i>Online</i> → Role <i>Host</i>, pick mode and level, then <i>Host game</i>. You get a lobby code like <code>MT7JA-E75Y5</code> – it's already copied.</li>
-      <li><b>Share</b>Send the code to your friend.</li>
-      <li><b>Join</b>Your friend picks <i>Online</i> → Role <i>Join</i>. A copied code is filled in automatically (or paste it with <kbd>Ctrl+V</kbd>). <i>Connect</i> – go!</li>
+      <li><b>Host</b>Main menu → <i>Online</i> → Role <i>Host</i>, pick mode and level, then <i>Host game</i>. You get a short code like <code>K7Q-F2M</code> – it's already copied.</li>
+      <li><b>Share</b>Send the code to your friend. It works across different networks.</li>
+      <li><b>Join</b>Your friend picks <i>Online</i> → Role <i>Join</i>, pastes the code with <kbd>Ctrl+V</kbd> and picks <i>Connect</i> – go!</li>
     </ol>
-    <div class="note info">Zetris asks your router to open the port by itself (UPnP). If the lobby says <i>"same Wi-Fi or VPN only"</i>, your router said no – play in the same network, open UDP port <code>7777</code> by hand, or both use a free VPN like ZeroTier or Radmin VPN. Allow Zetris in the Windows firewall when asked.</div>
+    <p class="lead" style="font-size:16px">Want to watch? Pick Role <i>Watch</i> and use the same code. You can join at any time, even in the middle of a match (up to 4 watchers).</p>
+    <div class="note info">The short code works in most networks without any router setup. If the lobby says <i>"same Wi-Fi or VPN only"</i>, play in the same network, open UDP port <code>7777</code> on the host's router, or both use a free VPN like ZeroTier or Radmin VPN. Allow Zetris in the Windows firewall when asked.</div>
   </div>
 </section>
 

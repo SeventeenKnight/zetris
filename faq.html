@@ -21,6 +21,11 @@
       <p>No. Zetris contains no graphics, music, level data or ROM. It reads everything at runtime from a ROM image of a cartridge you own. Without your own ROM it won't start.</p></details>
     <details><summary>Where can I get the ROM?</summary>
       <p>Dump it from your own cartridge with a dumping device. We don't share ROMs or links to them, and won't answer requests for them.</p></details>
+    <details><summary>My ROM is rejected</summary>
+      <p>Zetris only accepts a clean dump of the North American (USA) version. The message tells you why:</p>
+      <ul><li><i>Wrong file size</i> – it's a different game or version (Europe/PAL, Japan), or the file has no iNES header. Pick the <code>.nes</code> file itself, not a <code>.zip</code>.</li>
+        <li><i>Invalid NES header</i> – the header says a different mapper. Re-dump or fix the header.</li>
+        <li><i>Checksum mismatch</i> – the data was changed (a hack, a patch or a bad dump). Zetris compares the SHA-1 of the data without the 16-byte header – see the <a href="setup.html">setup guide</a>.</li></ul></details>
     <details><summary>Is it a remake or an emulator?</summary>
       <p>Neither. The original game routines were translated into C and run natively, with a model of the console's picture and sound chips. A test tool runs every translated routine next to the original code in a CPU emulator with random states – all of them match.</p></details>
     <details><summary>Does it play exactly like the original?</summary>
@@ -29,15 +34,24 @@
       <p>The program is not code-signed, so SmartScreen shows a warning. Click <i>More info → Run anyway</i>. If you're unsure, scan the file yourself first.</p></details>
     <details><summary>Online doesn't connect</summary>
       <ul><li>Both players need the same Zetris version.</li>
-        <li>Since 1.2.4 the host gets a short code (like AB1-2CD) that works across different networks. Both games find each other through a public meeting point (STUN + ntfy.sh, only your addresses are shared there), then play directly. Some networks (certain mobile hotspots or company networks) block this – then open UDP 7777 on the host's router or use ZeroTier / Radmin VPN.</li>
+        <li>Since 1.2.4 the host gets a short code (like K7Q-F2M) that works across different networks. Both games find each other through a public meeting point (STUN + ntfy.sh, only your addresses are shared there), then play directly. Some networks (certain mobile hotspots or company networks) block this – then open UDP 7777 on the host's router or use ZeroTier / Radmin VPN.</li>
         <li>Allow Zetris in the Windows firewall.</li>
         <li>Some mobile hotspots and providers (CGNAT) block incoming connections – a VPN helps there.</li></ul></details>
     <details><summary>Online feels laggy</summary>
       <p>Raise <i>Input delay</i> in the lobby from 3 to 4 or 5 frames. With a good connection 2 also works. The ping is shown at the top right in game.</p></details>
     <details><summary>What does DESYNC mean?</summary>
       <p>Both PCs compare a checksum of the game every second. If they ever differ, the games drifted apart. That should never happen – if it does, please open an issue on GitHub with the mode and level.</p></details>
+    <details><summary>How do the leaderboards and the daily challenge work?</summary>
+      <p>Pick a name under <i>Records → Online</i>. After that, your results in the solo modes are uploaded automatically (turn it off under <i>Esc → System → Online scores</i>). Only the name and the result are sent – no account, no e-mail. Games with helpers (ASSIST) are never uploaded.</p>
+      <p>The daily challenge gives everyone the same mode, level and pieces for one day (UTC). Only your first try of the day counts; after that you can keep practicing. Helpers like hold or hard drop are switched off in the daily challenge, like in online games.</p></details>
+    <details><summary>How do I share custom rules?</summary>
+      <p>Choose mode <i>Custom</i> → <i>Rules</i>. The code at the bottom (5 letters) holds all your rules: <kbd>A</kbd> copies it. To use a friend's code, press <kbd>Ctrl+V</kbd> on that screen, or <i>Select</i> on the code line to type it in.</p></details>
+    <details><summary>Was Zetris made with AI?</summary>
+      <p>Yes. Zetris was built by one person together with an AI assistant (Claude by Anthropic), which wrote much of the code. To make sure the game still plays like the original, every translated routine is tested against the original code, and new features get their own automatic tests.</p></details>
+    <details><summary>Where do I report bugs or give feedback?</summary>
+      <p>Please <a data-gh="/issues/new">open an issue on GitHub</a>. Helpful details: your Zetris version (bottom right in the menu), the mode and level, and what you did right before the bug. A screenshot (<kbd>F12</kbd>) helps a lot.</p></details>
     <details><summary>Where are my settings and saves?</summary>
-      <p>In <code>%APPDATA%\Zetris\Zetris\</code>: <code>settings.ini</code>, highscores, records and saves for Infinite and Zen, plus your imported ROM.</p></details>
+      <p>In <code>%APPDATA%\Zetris\Zetris\</code>: <code>settings.ini</code>, highscores, records, ghosts, saves for Infinite and Zen, plus your imported ROM.</p></details>
     <details><summary>Will there be Linux / macOS builds?</summary>
       <p>Zetris is built on SDL3 and also runs on Linux. Official builds for other systems may come later.</p></details>
   </div>
