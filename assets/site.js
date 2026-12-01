@@ -79,3 +79,19 @@
   zoom.onclick = () => zoom.classList.remove("on");
   document.querySelectorAll(".gallery img").forEach(img => img.onclick = () => { zoom.querySelector("img").src = img.src; zoom.classList.add("on"); });
 })();
+
+
+/* Version auf den Download-Knöpfen automatisch vom neuesten GitHub-Release holen */
+(function () {
+  if (!window.fetch) return;
+  fetch('https://api.github.com/repos/SeventeenKnight/zetris/releases/latest?vers=1')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rel) {
+      if (!rel || !rel.tag_name) return;
+      var v = rel.tag_name.replace(/^v/i, '');
+      document.querySelectorAll('.btn .sub').forEach(function (s) {
+        s.textContent = s.textContent.replace(/V[0-9]+(?:[.][0-9]+)+/i, 'V' + v);
+      });
+    })
+    .catch(function () {});
+})();
