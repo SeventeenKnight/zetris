@@ -228,3 +228,10 @@ footer p { margin: 0 0 10px; max-width: 70ch; }
 section.trailer { padding: 40px 0 70px; text-align: center; }
 section.trailer .screen { max-width: 1000px; margin: 10px auto 0; }
 section.trailer video { display: block; aspect-ratio: 16 / 9; }
+
+/* Modi: feste Spalten, damit 18 Karten aufgehen */
+.modes { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .modes { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .modes { grid-template-columns: 1fr; } }
+a.mode.more { display: block; text-decoration: none; background: transparent; outline: 4px dashed var(--edge); outline-offset: -4px; }
+.media .note { margin: 10px 0 0; font-size: 13px; color: var(--mute); text-align: center; }
