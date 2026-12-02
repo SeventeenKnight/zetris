@@ -33,6 +33,15 @@
 </header>
 <div class="wrap divider"></div>
 
+<section class="trailer" id="trailer" hidden>
+  <div class="wrap">
+    <div class="kicker">TRAILER</div>
+    <h2>Everything Zetris can do, in 80 seconds</h2>
+    <div class="screen"><video src="img/trailer.mp4" poster="img/trailer_poster.jpg" controls preload="none" playsinline></video><span class="led"></span></div>
+  </div>
+</section>
+<script>fetch("img/trailer.mp4",{method:"HEAD"}).then(r=>{if(r.ok)document.getElementById("trailer").hidden=false}).catch(()=>{})</script>
+
 <section class="reveal">
   <div class="wrap">
     <div class="feature">
