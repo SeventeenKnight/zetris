@@ -15,15 +15,7 @@
   document.body.prepend(nav);
   nav.querySelector(".burger").onclick = () => nav.querySelector("ul").classList.toggle("open");
 
-  const foot = document.createElement("footer");
-  foot.innerHTML = `<div class="wrap"><div>
-      <p><b style="color:var(--dim)">Zetris</b> is an unofficial fan project for preservation and fun. It is not affiliated with, endorsed or sponsored by any rights holder of the original game.</p>
-      <p>Zetris ships no game data. All graphics, music and game data are read at runtime from a ROM image that you dumped from a cartridge you own. Do not ask for ROMs – we cannot help with that.</p>
-      <p>All trademarks belong to their respective owners.</p>
-      <p class="legal"><b style="color:var(--dim)">License:</b> Zetris is freeware – free to download, play and share unchanged. The game's source code is not published.
-        <b style="color:var(--dim)">Feedback &amp; bugs:</b> <a href="${gh}/issues" target="_blank" rel="noopener">open an issue on GitHub</a>.</p></div>
-    <nav>${links.map(l => `<a href="${l[0]}">${l[1]}</a>`).join("")}<a href="${gh}" target="_blank" rel="noopener">GitHub</a></nav></div>`;
-  document.body.append(foot);
+  // Fußzeile steht fest in jeder Seite (auch ohne JavaScript lesbar); nur Links hier nachziehen
 
   // Release- und Repo-Links aus der Pages-Adresse ableiten (name.github.io/repo)
   function repoUrl() {
