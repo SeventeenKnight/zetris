@@ -55,6 +55,7 @@ Full guide, controls and FAQ: **[seventeenknight.github.io/zetris](https://seven
 <img src="img/h_legal.svg" width="100%" alt="Legal">
 
 Zetris is an unofficial fan project for preservation and fun. It is not affiliated with, endorsed or sponsored by any rights holder of the original game. **Zetris ships no game data** – all graphics, music and game data are read at runtime from a ROM image you dumped from a cartridge you own. Please don't ask for ROMs or post links to them.
+Thanks to the [TetrisNESDisasm](https://github.com/CelestialAmber/TetrisNESDisasm) disassembly by CelestialAmber, which made this port possible.
 All trademarks belong to their respective owners. The website uses the fonts *Press Start 2P* and *Pixelify Sans* (SIL Open Font License).
 
 <p align="center"><img src="img/divider.svg" width="100%" alt=""></p>
