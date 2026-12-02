@@ -223,3 +223,8 @@ footer p { margin: 0 0 10px; max-width: 70ch; }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .5s steps(5), transform .5s steps(5); }
 .reveal.on { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .logo-blocks i, .btn .ico, .btn.shine::after, .screen .led { animation: none; } .reveal { opacity: 1; transform: none; } }
+
+/* Trailer */
+section.trailer { padding: 40px 0 70px; text-align: center; }
+section.trailer .screen { max-width: 1000px; margin: 10px auto 0; }
+section.trailer video { display: block; aspect-ratio: 16 / 9; }
